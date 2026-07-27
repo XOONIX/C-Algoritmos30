@@ -1,0 +1,14 @@
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.AssemblyInfoInputs.cache
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.AssemblyInfo.cs
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\bin\Debug\net8.0\Ejercicios#0.exe
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\bin\Debug\net8.0\Ejercicios#0.deps.json
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\bin\Debug\net8.0\Ejercicios#0.runtimeconfig.json
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\bin\Debug\net8.0\Ejercicios#0.dll
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\bin\Debug\net8.0\Ejercicios#0.pdb
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.dll
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\refint\Ejercicios#0.dll
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.pdb
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\Ejercicios#0.genruntimeconfig.cache
+C:\Users\Aprendiz\source\repos\Ejercicios#0\Ejercicios#0\obj\Debug\net8.0\ref\Ejercicios#0.dll
